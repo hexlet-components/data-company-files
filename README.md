@@ -1,4 +1,19 @@
+<div align="center">
+
+<a href="https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=data-company-files">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_white_rus.svg">
+        <img src="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_primary_rus.svg" alt="Хекслет" height="64">
+    </picture>
+</a>
+
 # data-company-files
+
+[![CI](https://github.com/hexlet-components/data-company-files/actions/workflows/main.yml/badge.svg)](https://github.com/hexlet-components/data-company-files/actions/workflows/main.yml)
+
+</div>
+
+Проект создаёт и поддерживает команда [Хекслета](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=data-company-files), образовательного проекта.
 
 Данные здесь синтетические. Имена, телефоны, почты и суммы выдуманы, домены взяты из зарезервированных под примеры (`example.com`, `example.ru`), совпадения с настоящими людьми и компаниями случайны.
 
@@ -53,9 +68,3 @@ make test
 ```
 
 Считает файлы, выявляет совпадения имён без учёта латинского регистра, ловит кодировку кроме UTF-8 и проверяет, что ловушки на месте. Нужна, когда набор правят: пропавшая ловушка снаружи неотличима от целого набора.
-
----
-
-[![Hexlet Ltd. logo](https://raw.githubusercontent.com/Hexlet/assets/master/images/hexlet_logo128.png)](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=data-company-files)
-
-This repository is created and maintained by the team and the community of Hexlet, an educational project. [Read more about Hexlet](https://hexlet.io/pages/about?utm_source=github&utm_medium=link&utm_campaign=data-company-files).
